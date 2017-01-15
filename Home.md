@@ -12,6 +12,7 @@ Welcome to the PaintingJam_EditionJan2017 wiki!
 - hierarchy of strokes
 - export to Collada. Using ASSIMP code as reference. Implementing in ThreeJS (cf [comment](https://github.com/aframevr/a-painter/commit/2d3b15e289123c7dbda830a7e8e9ede679b379ab#commitcomment-20478349))
 - working with Touch (worked)
+- JSON drag&drop didn't work but fixed via https://github.com/feiss/a-painter/tree/jsondnd
 
 #Artwork done
 
