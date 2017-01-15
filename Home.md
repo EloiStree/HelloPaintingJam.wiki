@@ -29,7 +29,7 @@ Welcome to the PaintingJam_EditionJan2017 wiki!
 ## Lea
 - [House](https://aframe.io/a-painter/?url=https://ucarecdn.com/3806d284-52e3-4e9e-b4eb-e9fe22fe7cf6/)
 
-## Vladimir
+## [Vladimir](http://www.vr-human.com/)
 - [Island](https://aframe.io/a-painter/?url=https://ucarecdn.com/109e933f-458e-4469-b6b3-b0bbe85e07be/)
 - [Winter tree](https://aframe.io/a-painter/?url=https://ucarecdn.com/41ec0015-14b2-42e7-8722-103ee7e0c333/)
 - [Woman](https://aframe.io/a-painter/?url=https://ucarecdn.com/bac94428-6937-4de0-ac9a-dd5ea8471e09/)
