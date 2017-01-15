@@ -1,8 +1,9 @@
 Welcome to the PaintingJam_EditionJan2017 wiki!
 
-#Code done
-
-- ?
+# Needs
+1. scaling
+1. export
+1. autosave (or at least local copy to prevent data loss on crash)
 
 # Hack attempts
 
