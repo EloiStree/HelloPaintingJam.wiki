@@ -34,7 +34,6 @@ For more see the TODO painting further down.
 ![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/16121779_10155565164754237_937039993_o.jpg)
 ![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/16122014_10155565164759237_679876394_o.jpg)
 ![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/16122287_10155565164624237_198448493_o.jpg)
-![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484490556534.png)
 ![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484493793845.png)
 
 
@@ -57,6 +56,8 @@ For more see the TODO painting further down.
 - [TODO list](https://aframe.io/a-painter/?url=https://ucarecdn.com/66f9e66d-4f1f-4f5c-b64e-3742894220a4/)
 - [productivity stage](https://aframe.io/a-painter/?url=https://ucarecdn.com/a4f4428d-ebf2-4b7a-beb2-e0a341daa77b/)
 - [YogaVR](https://aframe.io/a-painter/?url=https://ucarecdn.com/59811718-62f6-4e21-ad66-3e3de6359868/)
+
+![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484490556534.png)
 
 ## Unknown
 - [unkown](https://aframe.io/a-painter/?url=https://ucarecdn.com/c6c30ff7-41d2-45d1-9112-2a0da2296882/)
