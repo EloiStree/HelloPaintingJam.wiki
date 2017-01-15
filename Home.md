@@ -25,6 +25,7 @@ Welcome to the PaintingJam_EditionJan2017 wiki!
 
 ## Fabien
 - [TODO list](https://aframe.io/a-painter/?url=https://ucarecdn.com/66f9e66d-4f1f-4f5c-b64e-3742894220a4/)
+- [productivity stage](https://aframe.io/a-painter/?url=https://ucarecdn.com/a4f4428d-ebf2-4b7a-beb2-e0a341daa77b/)
 
 ## Unknown
 - [unkown](https://aframe.io/a-painter/?url=https://ucarecdn.com/c6c30ff7-41d2-45d1-9112-2a0da2296882/)
