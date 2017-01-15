@@ -1,5 +1,6 @@
 Welcome to the PaintingJam_EditionJan2017 wiki!
 
+#Artwork done
 
 ## [Raphaël Villegas](https://www.facebook.com/rvillustration/?fref=ts&__mref=message_bubble)
 - [Kid on playa](https://aframe.io/a-painter/?url=https://ucarecdn.com/388f9682-e7a6-4d43-aded-b375bfe45558/)
@@ -17,7 +18,7 @@ Welcome to the PaintingJam_EditionJan2017 wiki!
 ## Vladimir
 - [Island](https://aframe.io/a-painter/?url=https://ucarecdn.com/109e933f-458e-4469-b6b3-b0bbe85e07be/)
 
-## ?
+## Emile
 - [Forest trip](https://aframe.io/a-painter/?url=https://ucarecdn.com/5a1d843b-414e-4e1d-a3e2-831afadf6ef4/)
 
 ## Fabien
