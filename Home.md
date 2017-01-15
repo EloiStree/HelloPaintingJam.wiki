@@ -1,5 +1,17 @@
 Welcome to the PaintingJam_EditionJan2017 wiki!
 
+![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2260.JPG)
+![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2261.JPG)
+![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2266.JPG)
+![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2269.JPG)
+![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2271.JPG)
+![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2275.JPG)
+![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2277.JPG)
+![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2281.JPG)
+![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2288.JPG)
+![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2290.JPG)
+![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2291.JPG)
+
 # Needs
 1. scaling (to reach high place, work on details, etc)
 1. export (to become part of a proper workflow)
