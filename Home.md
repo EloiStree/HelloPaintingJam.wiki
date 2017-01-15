@@ -11,6 +11,7 @@ Welcome to the PaintingJam_EditionJan2017 wiki!
 - super-hands for in VR editing
 - hierarchy of strokes
 - export to obj and Collada
+- working with Touch (worked)
 
 #Artwork done
 
