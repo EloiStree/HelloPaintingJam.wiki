@@ -34,10 +34,10 @@ Welcome to the PaintingJam_EditionJan2017 wiki!
 - [Winter tree](https://aframe.io/a-painter/?url=https://ucarecdn.com/41ec0015-14b2-42e7-8722-103ee7e0c333/)
 - [Woman](https://aframe.io/a-painter/?url=https://ucarecdn.com/bac94428-6937-4de0-ac9a-dd5ea8471e09/)
 
-## Emile
+## [Emile](http://emilesonneveld.be/category/portfolio/)
 - [Forest trip](https://aframe.io/a-painter/?url=https://ucarecdn.com/5a1d843b-414e-4e1d-a3e2-831afadf6ef4/)
 
-## Fabien
+## [Fabien](https://fabien.benetou.fr)
 - [TODO list](https://aframe.io/a-painter/?url=https://ucarecdn.com/66f9e66d-4f1f-4f5c-b64e-3742894220a4/)
 - [productivity stage](https://aframe.io/a-painter/?url=https://ucarecdn.com/a4f4428d-ebf2-4b7a-beb2-e0a341daa77b/)
 - [YogaVR](https://aframe.io/a-painter/?url=https://ucarecdn.com/59811718-62f6-4e21-ad66-3e3de6359868/)
