@@ -61,6 +61,10 @@ For more see the TODO painting further down.
 - [Winter tree](https://aframe.io/a-painter/?url=https://ucarecdn.com/41ec0015-14b2-42e7-8722-103ee7e0c333/)
 - [Woman](https://aframe.io/a-painter/?url=https://ucarecdn.com/bac94428-6937-4de0-ac9a-dd5ea8471e09/)
 
+![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484496438172.png)
+![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484496469055.png)
+![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484496554987.png)
+
 ## [Emile](http://emilesonneveld.be/category/portfolio/)
 - [Forest trip](https://aframe.io/a-painter/?url=https://ucarecdn.com/5a1d843b-414e-4e1d-a3e2-831afadf6ef4/)
 
@@ -70,14 +74,7 @@ For more see the TODO painting further down.
 - [YogaVR](https://aframe.io/a-painter/?url=https://ucarecdn.com/59811718-62f6-4e21-ad66-3e3de6359868/)
 
 ![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484490556534.png)
+![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484496529241.png)
 
 ## Unknown
 - [unkown](https://aframe.io/a-painter/?url=https://ucarecdn.com/c6c30ff7-41d2-45d1-9112-2a0da2296882/)
-
-
-![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484490556534.png)
-![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484493793845.png)
-![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484496438172.png)
-![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484496469055.png)
-![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484496529241.png)
-![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484496554987.png)
