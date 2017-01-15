@@ -4,6 +4,7 @@ Welcome to the PaintingJam_EditionJan2017 wiki!
 1. scaling (to reach high place, work on details, etc)
 1. export (to become part of a proper workflow)
 1. autosave (or at least local copy to prevent data loss on crash)
+For more see the TODO painting further down.
 
 # Hack attempts
 
