@@ -17,6 +17,7 @@ Welcome to the PaintingJam_EditionJan2017 wiki!
 
 ## Vladimir
 - [Island](https://aframe.io/a-painter/?url=https://ucarecdn.com/109e933f-458e-4469-b6b3-b0bbe85e07be/)
+- [Winter tree](https://aframe.io/a-painter/?url=https://ucarecdn.com/41ec0015-14b2-42e7-8722-103ee7e0c333/)
 
 ## Emile
 - [Forest trip](https://aframe.io/a-painter/?url=https://ucarecdn.com/5a1d843b-414e-4e1d-a3e2-831afadf6ef4/)
