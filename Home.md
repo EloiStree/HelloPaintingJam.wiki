@@ -27,7 +27,7 @@ Welcome to the PaintingJam_EditionJan2017 wiki!
 ## [Eloi](http://www.jams.center/)
 - [Sangoku with spirit bomb](https://aframe.io/a-painter/?url=https://ucarecdn.com/a5ba9eb5-645f-4bbb-9522-c76fdc28e664/)
 
-## Lea
+## [Lea](https://www.facebook.com/search/top/?q=Lea+Rogliano&init=public)
 - [House](https://aframe.io/a-painter/?url=https://ucarecdn.com/3806d284-52e3-4e9e-b4eb-e9fe22fe7cf6/)
 
 ## [Vladimir](http://www.vr-human.com/)
