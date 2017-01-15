@@ -2,8 +2,8 @@ Welcome to the PaintingJam_EditionJan2017 wiki!
 
 
 ## [Raphaël Villegas](https://www.facebook.com/rvillustration/?fref=ts&__mref=message_bubble)
-- Kid on playa : https://aframe.io/a-painter/?url=https://ucarecdn.com/388f9682-e7a6-4d43-aded-b375bfe45558/
-- Forest : https://aframe.io/a-painter/?url=https://ucarecdn.com/9daf7979-5e92-4b72-a8e6-0f9b2e587a70/
-- Sirene : https://aframe.io/a-painter/?url=https%3A%2F%2Fucarecdn.com%2F126d2d0f-84d6-4a9c-a1e8-15e845888b27%2F
-- Space Kid : https://aframe.io/a-painter/?url=https%3A%2F%2Fucarecdn.com%2Fa59dd4d7-245e-4ea3-98a2-6ac84260286b%2F
-- Fisherman : https://aframe.io/a-painter/?url=https://ucarecdn.com/12076fcf-18f4-4c39-bd89-76139cefc6bd/
+- [Kid on playa](https://aframe.io/a-painter/?url=https://ucarecdn.com/388f9682-e7a6-4d43-aded-b375bfe45558/)
+- [Forest](https://aframe.io/a-painter/?url=https://ucarecdn.com/9daf7979-5e92-4b72-a8e6-0f9b2e587a70/)
+- [Sirene](https://aframe.io/a-painter/?url=https%3A%2F%2Fucarecdn.com%2F126d2d0f-84d6-4a9c-a1e8-15e845888b27%2F)
+- [Space Kid](https://aframe.io/a-painter/?url=https%3A%2F%2Fucarecdn.com%2Fa59dd4d7-245e-4ea3-98a2-6ac84260286b%2F)
+- [Fisherman](https://aframe.io/a-painter/?url=https://ucarecdn.com/12076fcf-18f4-4c39-bd89-76139cefc6bd/)
