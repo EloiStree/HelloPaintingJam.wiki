@@ -6,8 +6,9 @@ Welcome to the PaintingJam_EditionJan2017 wiki!
 
 # Hack attempts
 
-- merging JSON via URL
-- physics in Apainter
+- merging JSON via URL (for multi or layers)
+- physics in Apainter (partly worked)
+- super-hands for in VR editing
 - hierarchy of strokes
 - export to obj and Collada
 
