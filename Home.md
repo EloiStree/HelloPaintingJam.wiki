@@ -28,6 +28,16 @@ For more see the TODO painting further down.
 - [Earth siren](https://aframe.io/a-painter/?url=https%3A%2F%2Fucarecdn.com%2Fa1105661-95fd-438c-903b-e78ed604234e%2F)
 - [Dragonball](https://aframe.io/a-painter/?urljson=https://vatelier.net/MyDemo/ApainterPhysics/json/newjsons/demo(7).json)
 
+[](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/16010230_10155565164744237_1744042481_o.jpg)
+[](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/16106854_10155565164629237_2104971719_o.jpg)
+[](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/16121399_10155565164749237_632713010_o.jpg)
+[](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/16121779_10155565164754237_937039993_o.jpg)
+[](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/16122014_10155565164759237_679876394_o.jpg)
+[](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/16122287_10155565164624237_198448493_o.jpg)
+[](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484490556534.png)
+[](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484493793845.png)
+
+
 ## [Eloi](http://www.jams.center/)
 - [Sangoku with spirit bomb](https://aframe.io/a-painter/?url=https://ucarecdn.com/a5ba9eb5-645f-4bbb-9522-c76fdc28e664/)
 
