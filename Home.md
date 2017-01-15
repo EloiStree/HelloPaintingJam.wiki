@@ -33,7 +33,7 @@ For more see the TODO painting further down.
 
 ## [Lea](https://www.facebook.com/search/top/?q=Lea+Rogliano&init=public)
 - [House](https://aframe.io/a-painter/?url=https://ucarecdn.com/3806d284-52e3-4e9e-b4eb-e9fe22fe7cf6/)
-- https://aframe.io/a-painter/?urljson=https://vatelier.net/MyDemo/ApainterPhysics/json/newjsons/demo(6).json
+- [Chairs](https://aframe.io/a-painter/?urljson=https://vatelier.net/MyDemo/ApainterPhysics/json/newjsons/demo(6).json)
 
 ## [Vladimir](http://www.vr-human.com/)
 - [Island](https://aframe.io/a-painter/?url=https://ucarecdn.com/109e933f-458e-4469-b6b3-b0bbe85e07be/)
