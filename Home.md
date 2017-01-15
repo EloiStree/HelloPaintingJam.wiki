@@ -10,7 +10,7 @@ Welcome to the PaintingJam_EditionJan2017 wiki!
 - physics in Apainter (partly worked)
 - super-hands for in VR editing
 - hierarchy of strokes
-- export to obj and Collada
+- export to Collada. Using ASSIMP code as reference. Implementing in ThreeJS
 - working with Touch (worked)
 
 #Artwork done
