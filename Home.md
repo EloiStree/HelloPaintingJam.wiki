@@ -1,5 +1,16 @@
 Welcome to the PaintingJam_EditionJan2017 wiki!
 
+#Code done
+
+- ?
+
+# Hack attempts
+
+- merging JSON via URL
+- physics in Apainter
+- hierarchy of strokes
+- export to obj and Collada
+
 #Artwork done
 
 ## [Raphaël Villegas](https://www.facebook.com/rvillustration/?fref=ts&__mref=message_bubble)
