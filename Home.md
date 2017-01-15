@@ -1,5 +1,7 @@
 Welcome to the PaintingJam_EditionJan2017 wiki!
 
+Visit our channel [#paintingjam](https://aframevr.slack.com/messages/paintingjam/) on the Aframe slack.
+
 ![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2260.JPG)
 ![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2261.JPG)
 ![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2266.JPG)
