@@ -23,6 +23,7 @@ Welcome to the PaintingJam_EditionJan2017 wiki!
 - [Sirene](https://aframe.io/a-painter/?url=https%3A%2F%2Fucarecdn.com%2F126d2d0f-84d6-4a9c-a1e8-15e845888b27%2F)
 - [Space Kid](https://aframe.io/a-painter/?url=https%3A%2F%2Fucarecdn.com%2Fa59dd4d7-245e-4ea3-98a2-6ac84260286b%2F)
 - [Fisherman](https://aframe.io/a-painter/?url=https://ucarecdn.com/12076fcf-18f4-4c39-bd89-76139cefc6bd/)
+- [Earth siren](https://aframe.io/a-painter/?url=https%3A%2F%2Fucarecdn.com%2Fa1105661-95fd-438c-903b-e78ed604234e%2F)
 
 ## [Eloi](http://www.jams.center/)
 - [Sangoku with spirit bomb](https://aframe.io/a-painter/?url=https://ucarecdn.com/a5ba9eb5-645f-4bbb-9522-c76fdc28e664/)
