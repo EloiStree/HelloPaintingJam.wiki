@@ -7,7 +7,7 @@ Welcome to the PaintingJam_EditionJan2017 wiki!
 # Hack attempts
 
 - merging JSON via URL (for multi or layers)
-- physics in Apainter (partly worked)
+- physics in Apainter partly worked cf https://vatelier.net/MyDemo/ApainterPhysics/
 - super-hands for in VR editing
 - hierarchy of strokes
 - export to Collada. Using ASSIMP code as reference. Implementing in ThreeJS (cf [comment](https://github.com/aframevr/a-painter/commit/2d3b15e289123c7dbda830a7e8e9ede679b379ab#commitcomment-20478349))
