@@ -26,12 +26,14 @@ For more see the TODO painting further down.
 - [Space Kid](https://aframe.io/a-painter/?url=https%3A%2F%2Fucarecdn.com%2Fa59dd4d7-245e-4ea3-98a2-6ac84260286b%2F)
 - [Fisherman](https://aframe.io/a-painter/?url=https://ucarecdn.com/12076fcf-18f4-4c39-bd89-76139cefc6bd/)
 - [Earth siren](https://aframe.io/a-painter/?url=https%3A%2F%2Fucarecdn.com%2Fa1105661-95fd-438c-903b-e78ed604234e%2F)
+- [Dragonball](https://aframe.io/a-painter/?urljson=https://vatelier.net/MyDemo/ApainterPhysics/json/newjsons/demo(7).json)
 
 ## [Eloi](http://www.jams.center/)
 - [Sangoku with spirit bomb](https://aframe.io/a-painter/?url=https://ucarecdn.com/a5ba9eb5-645f-4bbb-9522-c76fdc28e664/)
 
 ## [Lea](https://www.facebook.com/search/top/?q=Lea+Rogliano&init=public)
 - [House](https://aframe.io/a-painter/?url=https://ucarecdn.com/3806d284-52e3-4e9e-b4eb-e9fe22fe7cf6/)
+- https://aframe.io/a-painter/?urljson=https://vatelier.net/MyDemo/ApainterPhysics/json/newjsons/demo(6).json
 
 ## [Vladimir](http://www.vr-human.com/)
 - [Island](https://aframe.io/a-painter/?url=https://ucarecdn.com/109e933f-458e-4469-b6b3-b0bbe85e07be/)
