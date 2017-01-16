@@ -80,3 +80,7 @@ For more see the TODO painting further down.
 
 ## Unknown
 - [unkown](https://aframe.io/a-painter/?url=https://ucarecdn.com/c6c30ff7-41d2-45d1-9112-2a0da2296882/)
+
+# Tips and tricks
+- using the inspector to place reference images and models
+- using the inspector to add components to entities generated from a painting
