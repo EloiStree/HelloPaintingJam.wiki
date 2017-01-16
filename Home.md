@@ -99,3 +99,12 @@ For more see the TODO painting further down.
 - [Michiel](https://sketchfab.com/models/1298f03ab0ab46e494db4a192766bf30)
 
 Done with a Phab2Pro in minutes, no manual edition.
+
+# Coverage
+- https://www.facebook.com/JamsCenter/
+- https://www.facebook.com/molengeek/posts/711162535715180
+- https://twitter.com/DenisOmelcenco/status/820350375152730113
+- https://twitter.com/fernandojsg/status/820792246920445954
+- https://twitter.com/ZsuBodi/status/820667625302884353
+- https://twitter.com/maxczet/status/820661230536916993
+- https://twitter.com/JamsCenter/status/820596323162460160
