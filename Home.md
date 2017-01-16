@@ -81,6 +81,16 @@ For more see the TODO painting further down.
 ## Unknown
 - [unkown](https://aframe.io/a-painter/?url=https://ucarecdn.com/c6c30ff7-41d2-45d1-9112-2a0da2296882/)
 
+# Teaching materials
+- live painting with Q&A of Vladimir
+
 # Tips and tricks
+- using Apainter with Touch
 - using the inspector to place reference images and models
 - using the inspector to add components to entities generated from a painting
+
+# 3D scans
+- [MolenGeek](https://sketchfab.com/models/9f9ceb71ed4c4670b99a0cfd1353ece6)
+- [Michiel](https://sketchfab.com/models/1298f03ab0ab46e494db4a192766bf30)
+
+Done with a Phab2Pro in minutes, no manual edition.
