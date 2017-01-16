@@ -86,10 +86,13 @@ For more see the TODO painting further down.
 
 # Tips and tricks
 - using Apainter with Touch
-- using the inspector to place reference images and models
-- using the inspector to add components to entities generated from a painting
-- teleportation from the center to the periphery to organize painting in space
-- teleportation while painting (trigger on in one hand, trackpad press&release in the other)
+- using the inspector to
+ - place reference images and models
+ - add components to entities generated from a painting
+ - add components to entities generated from a painting
+- teleportation 
+ - from the center to the periphery to organize painting in space
+ - while painting (trigger on in one hand, trackpad press&release in the other)
 
 # 3D scans
 - [MolenGeek](https://sketchfab.com/models/9f9ceb71ed4c4670b99a0cfd1353ece6)
