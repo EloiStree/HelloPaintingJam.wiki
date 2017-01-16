@@ -108,6 +108,8 @@ Done with a Phab2Pro in minutes, no manual edition.
 - https://twitter.com/ZsuBodi/status/820667625302884353
 - https://twitter.com/maxczet/status/820661230536916993
 - https://twitter.com/JamsCenter/status/820596323162460160
+- https://www.meetup.com/VR-LAB-Brussels/photos/all_photos/?photoAlbumId=27549096
+- Meetup https://www.meetup.com/VR-LAB-Brussels/events/235734190/
 
 # 360 photos / videos
 - https://theta360.com/s/aUe9UGmoqAzEkCx8Qq1ytNi2i
