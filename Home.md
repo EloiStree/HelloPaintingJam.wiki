@@ -113,3 +113,6 @@ Done with a Phab2Pro in minutes, no manual edition.
 
 # 360 photos / videos
 - https://theta360.com/s/aUe9UGmoqAzEkCx8Qq1ytNi2i
+
+# Follow up after the event
+- Emile three.js scene to Collada exporter https://github.com/EmileSonneveld/three.js/commit/b11336630e13841b395761c9d3c6b5c47e0b0bda
