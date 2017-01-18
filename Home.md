@@ -18,6 +18,7 @@ Visit our channel [#paintingjam](https://aframevr.slack.com/messages/paintingjam
 1. scaling (to reach high place, work on details, etc)
 1. export (to become part of a proper workflow)
 1. autosave (or at least local copy to prevent data loss on crash)
+1. initial posiion and rotation for shared painting
 
 For more see the TODO painting further down.
 
