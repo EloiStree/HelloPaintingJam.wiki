@@ -118,3 +118,4 @@ Done with a Phab2Pro in minutes, no manual edition.
 # Follow up after the event
 - Emile three.js scene to Collada exporter https://github.com/EmileSonneveld/three.js/commit/b11336630e13841b395761c9d3c6b5c47e0b0bda
 - Fabien a-stroke className to enable better interactions with Aframe components https://github.com/aframevr/a-painter/pull/186
+- Fabien scale.js to scale all strokes of a scene https://www.youtube.com/watch?v=tkgOLiITANg
