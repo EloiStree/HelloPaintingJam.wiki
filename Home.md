@@ -120,3 +120,4 @@ Done with a Phab2Pro in minutes, no manual edition.
 - Fabien [a-stroke className PR](https://github.com/aframevr/a-painter/pull/186) to enable better interactions with Aframe components
 - Fabien [scale.js brush](http://vatelier.net/MyDemo/ApainterPhysics/scale.js) to scale all strokes of a scene
  - [demo video](https://www.youtube.com/watch?v=tkgOLiITANg)
+- initial position and rotation for shared painting could be easily done in [painter.js](https://github.com/aframevr/a-painter/blob/master/src/systems/painter.js#L26)
