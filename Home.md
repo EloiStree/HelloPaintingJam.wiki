@@ -118,4 +118,5 @@ Done with a Phab2Pro in minutes, no manual edition.
 # Follow up after the event
 - Emile [three.js scene to Collada exporter](https://github.com/EmileSonneveld/three.js/commit/b11336630e13841b395761c9d3c6b5c47e0b0bda)
 - Fabien [a-stroke className PR](https://github.com/aframevr/a-painter/pull/186) to enable better interactions with Aframe components
-- Fabien [scale.js brush](http://vatelier.net/MyDemo/ApainterPhysics/scale.js) to scale all strokes of a scene https://www.youtube.com/watch?v=tkgOLiITANg
+- Fabien [scale.js brush](http://vatelier.net/MyDemo/ApainterPhysics/scale.js) to scale all strokes of a scene
+ - [demo video](https://www.youtube.com/watch?v=tkgOLiITANg)
