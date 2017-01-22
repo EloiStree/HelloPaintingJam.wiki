@@ -121,3 +121,4 @@ Done with a Phab2Pro in minutes, no manual edition.
 - Fabien [scale.js brush](http://vatelier.net/MyDemo/ApainterPhysics/scale.js) to scale all strokes of a scene
  - [demo video](https://www.youtube.com/watch?v=tkgOLiITANg)
 - initial position and rotation for shared painting could be easily done in [painter.js](https://github.com/aframevr/a-painter/blob/master/src/systems/painter.js#L26)
+- persisting template items position and rotation [demo video](https://www.youtube.com/watch?v=LQ3ca31fJ_k)
