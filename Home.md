@@ -8,6 +8,7 @@
  - A whole weekend organized by Eloi Stree and Fabien Benetou. VR painting taught by VR_Human. Sponsored my Mozilla and hosted by MolenGeek.
 
 ## Table of content
+- [[WriteUp]]
 - [[Photos]]
 - [[Artwork]]
 - Needs
