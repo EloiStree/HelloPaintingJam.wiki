@@ -11,13 +11,13 @@
 - [[WriteUp]]
 - [[Photos]]
 - [[Artwork]]
-- [Needs](#Needs)
-- [Hack attempts](#Hack-attempts)
-- [Tips and tricks](#Tips-and-tricks)
+- [Needs](#needs)
+- [Hack attempts](#hack-attempts)
+- [Tips and tricks](#tips-and-tricks)
 - [3D scans](#3D-scans)
-- [Coverage](#Coverage)
+- [Coverage](#coverage)
 - [360 photos / videos](#360-photos-videos)
-- [Follow up after the event](#Follow-up-after-the-event)
+- [Follow up after the event](#follow-up-after-the-event)
 
 ## Needs
 1. scaling (to reach high place, work on details, etc)
