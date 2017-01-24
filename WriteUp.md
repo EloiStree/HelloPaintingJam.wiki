@@ -15,6 +15,8 @@ It is becoming easier and easier to consume 3D objects in VR or on a traditional
 
 That was a pain but until few months ago it was the only affordable solution. Working in a 2D space, finding the point you want to change, rotate, change, repeat. It works but it is terribly tedious and not natural so it was limited to the few talented (it's not easy to project yourself in space) and dedicated (it takes hours) artists willing to accept the state of the tools. Then affordable precise room scale came along, meaning your position but also the position of your hands could be located in a 2x2x2m box with a sub-millimeter precision. There is no projection here, no mental model of axis, you push the button, move your arm, it draws in front of you. You take a step forward and can literally walk around your painting.
 
+![VladMorning1](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2275.JPG)
+
 Sadly this amazing progress in itself is not enough to make each and everyone of us artist. The same way that we can all take a pencil and draw on a piece of paper doesn't mean we will draw a master piece but at least, it means we can express ourselves naturally. **If we are willing to dedicate the time required to progress, we can all make 3D objects a lot more easily and that is great news for VR!** That's the promise of painting in VR.
 
 In order to train we had to install the precious hardware. It's great to be able to install a bunch of fancy hardware in the same space until you figure out they don't always play so well. Here are few tips that helped us: 
@@ -50,6 +52,12 @@ To setup Apainter with the Oculus Touch
 1. use [mchen's testing instance](https://a-painter.herokuapp.com/) (cf [mchen's branch](https://github.com/chenzlabs/a-painter/tree/heroku) and [PR 164](https://github.com/aframevr/a-painter/pull/164) )
 
 The evening we gathered in the main space to paint one after the other, from VR artists like VR_Human or artists just discovering the tool Raphaël Villegas, to hackers to random curious visiting the space for the occasion. We played a bit of pictionary or draw inspired by music or each other.
+
+![VladEvening](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2266.JPG)
+
+![Evening1](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2269.JPG)
+
+![Evening2](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2271.JPG)
 
 As the night settled people left one by one until the most passionate programmed and painted until the sunrise.
 
