@@ -115,8 +115,8 @@ Thanks to all participants for trusting is with your time, thanks to VR_Human fo
 
 Missed it and want to come to the next one? [Join our Meetup and be notified for the next one](https://www.meetup.com/VR-LAB-Brussels/)!
 
-<p align="center">
-Fabien Benetou, aka @Utopiah
+<p align="right">
+<a href="https://fabien.benetou.fr/">Fabien Benetou</a>, aka <a href="https://twitter.com/utopiah/">@Utopiah</a>
 </p>
 
 ***
