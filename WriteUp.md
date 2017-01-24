@@ -19,7 +19,7 @@ That was a pain but until few months ago it was the only affordable solution. Wo
 
 ![VladMorning1](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2275.JPG)
 
-Sadly this amazing progress in itself is not enough to make each and everyone of us artist. The same way that we can all take a pencil and draw on a piece of paper doesn't mean we will draw a master piece but at least, it means we can express ourselves naturally. **If we are willing to dedicate the time required to progress, we can all make 3D objects a lot more easily and that is great news for VR!** That's the promise of painting in VR.
+Sadly this amazing progress in itself is not enough to make each and everyone of us an artist. The same way that we can all take a pencil and draw on a piece of paper doesn't mean we will draw a master piece but at least, it means we can express ourselves naturally. **If we are willing to dedicate the time required to progress, we can all make 3D objects a lot more easily and that is great news for VR!** That's the promise of painting in VR.
 
 In order to train we had to install the precious hardware. It's great to be able to install a bunch of fancy hardware in the same space until you figure out they don't always play so well. Here are few tips that helped us: 
 
@@ -29,7 +29,7 @@ In order to train we had to install the precious hardware. It's great to be able
 * if the base stations can't see each other, plug the sync cable
 * you can't install more than 2 base stations in the same space
 * put tape as marking on the floor to delimit the space
-* draw your chaperon based on experienced participants will be
+* draw a very conservative chaperon if your participants are inexperienced
 
 Once that was done we had to actually decide what to do with ourselves so we briefly discussed, shown each other what was possible, what was missing, etc.
 
@@ -116,3 +116,6 @@ Thanks to all participants for trusting is with your time, thanks to VR_Human fo
 Missed it and want to come to the next one? [Join our Meetup and be notified for the next one](https://www.meetup.com/VR-LAB-Brussels/)!
 
 <a name="first"></a>Well we think it's the first ever but if you organized one before please do let us know, we want to learn from your experience!
+
+#But wait, there is more!
+Check our list of [tip&tricks](https://github.com/JamsCenter/PaintingJam_EditionJan2017/wiki#tips-and-tricks) or [code done after the event](https://github.com/JamsCenter/PaintingJam_EditionJan2017/wiki#follow-up-after-the-event).
