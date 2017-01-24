@@ -16,6 +16,7 @@ That was a pain but until few months ago it was the only affordable solution. Wo
 Sadly this amazing progress in itself is not enough to make each and everyone of us artist. The same way that we can all take a pencil and draw on a piece of paper doesn't mean we will draw a master piece but at least, it means we can express ourselves naturally. **If we are willing to dedicate the time required to progress, we can all make 3D objects a lot more easily and that is great news for VR!** That's the promise of painting in VR.
 
 In order to train we had to install the precious hardware. It's great to be able to install a bunch of fancy hardware in the same space until you figure out they don't always play so well. Here are few tips that helped us: 
+
 * there is no problem having a Vive and Rift in the same room
 * you can install 2 Vive in the physical space sharing 2 base stations
 * install the base stations as high as you can
@@ -27,6 +28,7 @@ In order to train we had to install the precious hardware. It's great to be able
 Once that was done we had to actually decide what to do with ourselves so we briefly discussed, shown each other what was possible, what was missing, etc.
 
 A quick trick that was found straight away was that you can use the inspector in Apainter.
+
 1. start Apainter and use it
 1. remove the HMD, start the inspector with `ctrl+alt+i`
 1. modify (move, scale, delete, etc) your strokes or reference objects
@@ -38,6 +40,7 @@ During lunch we discussed about everybody motivation for being there, discussed 
 
 ![Apainter on the Oculus](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2260.JPG)
 To setup Apainter with the Oculus Touch 
+
 1. install the experimental chromium latest from webvr.info
 1. enable webvr and gamepad extensions
 1. use [mchen's testing instance](https://a-painter.herokuapp.com/) (cf [mchen's branch](https://github.com/chenzlabs/a-painter/tree/heroku) and [PR 164](https://github.com/aframevr/a-painter/pull/164) )
