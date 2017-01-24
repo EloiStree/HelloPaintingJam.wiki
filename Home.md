@@ -1,8 +1,13 @@
-Welcome to the PaintingJam_EditionJan2017 wiki!
+#VR Painting Jam: Artists & Hackers
 
-Visit our channel [#paintingjam](https://aframevr.slack.com/messages/paintingjam/) on the Aframe slack.
+- What is VR painting ?
+ - A-Painter, Tilt Brush, Quill are software working with virtual reality devices. They allow to draw in 3D naturally, using the space around you rather than a flat computer screen.
+- Why the jam ?
+ - With the arrival of the virtual reality a new world is being explored.  Spacial virtual drawing has opened doors of a new graphic style. If you are curious like us, you are wondering…“Where those doors can lead us ?”
+- How?
+ - A whole weekend organized by Eloi Stree and Fabien Benetou. VR painting taught by VR_Human. Sponsored my Mozilla and hosted by MolenGeek.
 
-# Table of content
+## Table of content
 - [[Photos]]
 - [[Artwork]]
 - Needs
@@ -13,7 +18,7 @@ Visit our channel [#paintingjam](https://aframevr.slack.com/messages/paintingjam
 - 360 photos / videos
 - Follow up after the event
 
-# Needs
+## Needs
 1. scaling (to reach high place, work on details, etc)
 1. export (to become part of a proper workflow)
 1. autosave (or at least local copy to prevent data loss on crash)
@@ -21,8 +26,7 @@ Visit our channel [#paintingjam](https://aframevr.slack.com/messages/paintingjam
 
 For more see the TODO painting further down.
 
-# Hack attempts
-
+## Hack attempts
 - merging JSON via URL (for multi or layers)
 - physics in Apainter partly worked cf https://vatelier.net/MyDemo/ApainterPhysics/
 - super-hands for in VR editing
@@ -31,10 +35,10 @@ For more see the TODO painting further down.
 - working with Touch worked via https://github.com/chenzlabs/a-painter/tree/heroku
 - JSON drag&drop didn't work but fixed via https://github.com/feiss/a-painter/tree/jsondnd
 
-# Teaching materials
+## Teaching materials
 - live painting with Q&A of Vladimir
 
-# Tips and tricks
+## Tips and tricks
 - using Apainter with Touch
 - using the inspector to
  - place reference images and models
@@ -44,13 +48,13 @@ For more see the TODO painting further down.
  - from the center to the periphery to organize painting in space
  - while painting (trigger on in one hand, trackpad press&release in the other)
 
-# 3D scans
+## 3D scans
 - [MolenGeek](https://sketchfab.com/models/9f9ceb71ed4c4670b99a0cfd1353ece6)
 - [Michiel](https://sketchfab.com/models/1298f03ab0ab46e494db4a192766bf30)
 
 Done with a Phab2Pro in minutes, no manual edition.
 
-# Coverage
+## Coverage
 - https://www.facebook.com/JamsCenter/
 - https://www.facebook.com/molengeek/posts/711162535715180
 - https://twitter.com/DenisOmelcenco/status/820350375152730113
@@ -61,10 +65,11 @@ Done with a Phab2Pro in minutes, no manual edition.
 - https://www.meetup.com/VR-LAB-Brussels/photos/all_photos/?photoAlbumId=27549096
 - Meetup https://www.meetup.com/VR-LAB-Brussels/events/235734190/
 
-# 360 photos / videos
+## 360 photos / videos
 - https://theta360.com/s/aUe9UGmoqAzEkCx8Qq1ytNi2i
 
-# Follow up after the event
+## Follow up after the event
+- our channel [#paintingjam](https://aframevr.slack.com/messages/paintingjam/) on the Aframe slack.
 - Emile [three.js scene to Collada exporter](https://github.com/EmileSonneveld/three.js/commit/b11336630e13841b395761c9d3c6b5c47e0b0bda)
 - Fabien [a-stroke className PR](https://github.com/aframevr/a-painter/pull/186) to enable better interactions with Aframe components
 - Fabien [scale.js brush](http://vatelier.net/MyDemo/ApainterPhysics/scale.js) to scale all strokes of a scene
