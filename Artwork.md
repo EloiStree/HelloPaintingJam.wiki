@@ -42,8 +42,8 @@
 - [productivity stage](https://aframe.io/a-painter/?url=https://ucarecdn.com/a4f4428d-ebf2-4b7a-beb2-e0a341daa77b/)
 - [YogaVR](https://aframe.io/a-painter/?url=https://ucarecdn.com/59811718-62f6-4e21-ad66-3e3de6359868/)
 
-![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484490556534.png)
-![](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484496529241.png)
+![yoga VR](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-148449055654.png)
+![TODO list](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484496529241.png)
 
 ## Unknown
 - [unkown](https://aframe.io/a-painter/?url=https://ucarecdn.com/c6c30ff7-41d2-45d1-9112-2a0da2296882/)
