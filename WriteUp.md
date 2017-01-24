@@ -1,12 +1,14 @@
 TL;DR: VR painting is really cool, it is _not_ perfect but it's fun and useful already today!
 
-Few days ago in Brussels the world first[*](#first) VR painting jam took place! The entire weekend of the 14 and 15 of January 2017 we gathered artists and hackers at MolenGeek and set up our virtual reality (VR) hardware. Saturday early morning in cold cold Brussels we started as early as 9AM, some fighting the snow from Antwerp and others like Vlad, our guest artist invited thanks to Mozilla, all the way from Germany. We installed several HTC Vive and an Oculus Rift. Making sure that we could easily (and safely!) move around without having interference from each other.
+Few days ago in Brussels the world first[*](#first) VR painting jam took place! The entire weekend of the 14 and 15 of January 2017 we gathered artists and hackers at MolenGeek and set up our virtual reality (VR) hardware. Saturday early morning in cold cold Brussels we started as early as 9AM. Some fighting the snow from Antwerp and others like VR_Human, our guest artist invited thanks to Mozilla, all the way from Germany. We installed several HTC Vive and an Oculus Rift. Making sure that we could easily (and safely!) move around without having interference from each other.
 
 ![Vladimir](https://vatelier.net/MyDemo/ApainterPhysics/previews/Vladimir.jpg)
 
-Before diving into some technical tips we need to clarify why we did that. Why did we all wake up so early and carried all our gear elsewhere? Because... **making 3D objects is hard!**
+Quick VR paintings from our guest artist VR_Human
 
-It is becoming easier and easier to consume 3D objects in VR or on a traditional screen but before playing or working with those objects someone has to make them. Until recently that meant basically 
+Before diving into technical tips we need to clarify why we did that. Why did we all wake up so early and carried all our gear elsewhere? Because... **making 3D objects is hard!**
+
+It is becoming easier and easier to consume 3D objects in VR or on a traditional screen. Yet, before playing or working with those objects someone has to make them. Until recently that meant basically 
 
 ![blender example](http://www.crystalspace3d.org/mediawiki/images/9/99/Tut_open_cylinder.png)
 
@@ -15,21 +17,21 @@ It is becoming easier and easier to consume 3D objects in VR or on a traditional
 1. adjusting point in that extruded object
 1. rotating the object and repeating the last step until <strike>you give up</strike> you are satisfied.
 
-That was a pain but until few months ago it was the only affordable solution. Working in a 2D space, finding the point you want to change, rotate, change, repeat. It works but it is terribly tedious and not natural so it was limited to the few talented (it's not easy to project yourself in space) and dedicated (it takes hours) artists willing to accept the state of the tools. Then affordable precise room scale came along, meaning your position but also the position of your hands could be located in a 2x2x2m box with a sub-millimeter precision. There is no projection here, no mental model of axis, you push the button, move your arm, it draws in front of you. You take a step forward and can literally walk around your painting.
+That was a pain but that was the only affordable solution. Working in a 2D space, finding the point you want to change, rotate, change, repeat. It works but it is terribly tedious and not natural. It was limited to the few talented (it's not easy to project yourself in space) and dedicated (it takes hours) artists willing to accept the state of the tools. Then affordable precise room scale came along. Your position but also the position of your hands could be located in a 2x2x2m box with a sub-millimeter precision. There is no projection here, no mental model of axis: you push the button, move your arm, it draws in front of you. You take a step forward and can literally walk around your painting.
 
 ![VladMorning1](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2275.JPG)
 
-Sadly this amazing progress in itself is not enough to make each and everyone of us an artist. The same way that we can all take a pencil and draw on a piece of paper doesn't mean we will draw a master piece but at least, it means we can express ourselves naturally. **If we are willing to dedicate the time required to progress, we can all make 3D objects a lot more easily and that is great news for VR!** That's the promise of painting in VR.
+Sadly this amazing progress in itself is not enough to make each and everyone of us an artist. We can all take a pencil and draw on a piece of paper. It doesn't mean we will draw a master piece. At least though, it means we can express ourselves naturally. **If we are willing to dedicate the time required to progress, we can all make 3D objects a lot more easily and that is great news for VR!** That's the promise of painting in VR.
 
 In order to train we had to install the precious hardware. It's great to be able to install a bunch of fancy hardware in the same space until you figure out they don't always play so well. Here are few tips that helped us: 
 
-* there is no problem having a Vive and Rift in the same room
-* you can install 2 Vive in the physical space sharing 2 base stations
-* install the base stations as high as you can
-* if the base stations can't see each other, plug the sync cable
-* you can't install more than 2 base stations in the same space
 * put tape as marking on the floor to delimit the space
 * draw a very conservative chaperon if your participants are inexperienced
+* there is no problem having a Vive and Rift in the same room
+* install the base stations as high as you can
+* you can install 2 Vive in the physical space sharing 2 base stations
+* you can't install more than 2 base stations in the same space
+* if the base stations can't see each other, plug the sync cable
 
 Once that was done we had to actually decide what to do with ourselves so we briefly discussed, shown each other what was possible, what was missing, etc.
 
@@ -44,7 +46,7 @@ A quick trick that was found straight away was that you can use the inspector in
 
 This was a neat discovery even though it means removing then putting back the HMD and the controllers, which rapidly becomes cumbersome.
 
-During lunch we discussed about everybody motivation for being there, discussed what could realistically be done in less than 36hrs then started to paint and code during the afternoon. As time passed the list of ideas grew until it became hard to recall what was a new idea, what was a recurring need, etc. So, what could be do? Use the tools at our disposal of course: you can then explore our [TODO list](https://aframe.io/a-painter/?url=https://ucarecdn.com/66f9e66d-4f1f-4f5c-b64e-3742894220a4/) as a VR painting with quick prototypes on the far boundaries of the space (don't forget that you can teleport).
+During lunch we discussed about individual motivation, what could realistically be done in less than 36hrs then started to paint and code during the afternoon. As time passed the list of ideas grew until it became hard to recall what was a new idea, what was a recurring need, etc. What could be do? Use the tools at our disposal of course: you can then explore our [TODO list](https://aframe.io/a-painter/?url=https://ucarecdn.com/66f9e66d-4f1f-4f5c-b64e-3742894220a4/) as a VR painting with quick prototypes on the far boundaries of the space (don't forget that you can teleport).
 
 ![TODO list](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484496529241.png)
 
@@ -56,10 +58,10 @@ To setup Apainter with the Oculus Touch
 1. enable webvr and gamepad extensions
 1. use [mchen's testing instance](https://a-painter.herokuapp.com/) (cf [mchen's branch](https://github.com/chenzlabs/a-painter/tree/heroku) and [PR 164](https://github.com/aframevr/a-painter/pull/164) )
 
-As the list of limitations and idea grew we had to dig inside [the code of Apainter](https://github.com/aframevr/a-painter) but thanks to [@feiss](https://twitter.com/feiss)'s [great article](https://blog.mozvr.com/creating-a-new-a-painter-brush-using-the-brush-api/) on `addPoint()` it was a lot easier.
+As the list of limitations and ideas grew we had to dig inside [the code of Apainter](https://github.com/aframevr/a-painter) but thanks to [@feiss](https://twitter.com/feiss)'s [great article](https://blog.mozvr.com/creating-a-new-a-painter-brush-using-the-brush-api/) on `addPoint()` it was a lot easier.
 ![Code](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2261.JPG)
 
-The evening we gathered in the main space to paint one after the other, from VR artists like VR_Human or artists just discovering the tool Raphaël Villegas, to hackers to random curious visiting the space for the occasion. We played a bit of pictionary or draw inspired by music or each other.
+The evening we gathered in the main room to paint one after the other, from experienced VR artists like VR_Human or artists who just discovering the tool like Raphaël Villegas to hackers to random curious visiting the space for the occasion. Everybody had to try. We played a bit of pictionary or draw inspired by music or each other.
 
 ![VladEvening](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2266.JPG)
 
@@ -77,6 +79,8 @@ As the night settled people left one by one, only the most passionate coded and 
 
 ![Raphael](https://vatelier.net/MyDemo/ApainterPhysics/previews/Raphael.jpg)
 
+Raphael explored nearly non stop, learning very fast
+
 In the morning after a quick but well deserved breakfast (with some of the tastiest croissants and pains au chocolat from Brussels!) our favorite VR artist, VR_human, gave us an incredible session: drawing live in front of us while describing his thought process. He drew a nice pleasant beach while explaining
 
 - how you should not focus on details but rather draw and move on, again and again, accepting imperfections
@@ -88,7 +92,7 @@ and a lot more. (Video coming soon).
 
 You can experience this beach [here in VR](https://aframe.io/a-painter/?url=https://ucarecdn.com/109e933f-458e-4469-b6b3-b0bbe85e07be/).
 
-After this amazing session we had the pleasure to have a remote Q&A with feiss. feiss in addition to writing the previously mentioned article, also painting some of the nicest work done with Apainter (cf [Apainter issue #99](https://github.com/aframevr/a-painter/issues/99)) including the beautiful VR fox. He was able to give us tips and explain what was the process that lead to Apainter. We clarified what was exciting and frustrating with Apainter right now then exchanged on how we could fix it.
+After this amazing session we had the pleasure to have a remote Q&A with feiss. feiss, in addition to writing the previously mentioned article, also painting some of the nicest work done with Apainter (cf [Apainter issue #99](https://github.com/aframevr/a-painter/issues/99)) including the beautiful VR fox. He was able to give us tips and explain what was the process that lead to Apainter. We clarified what was exciting and frustrating with Apainter right now then exchanged on how we could fix it.
 
 ![feiss](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2281.JPG)
 
