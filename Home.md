@@ -2,17 +2,7 @@ Welcome to the PaintingJam_EditionJan2017 wiki!
 
 Visit our channel [#paintingjam](https://aframevr.slack.com/messages/paintingjam/) on the Aframe slack.
 
-![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2260.JPG)
-![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2261.JPG)
-![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2266.JPG)
-![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2269.JPG)
-![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2271.JPG)
-![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2275.JPG)
-![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2277.JPG)
-![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2281.JPG)
-![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2288.JPG)
-![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2290.JPG)
-![](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2291.JPG)
+[[Photos]]
 
 # Needs
 1. scaling (to reach high place, work on details, etc)
