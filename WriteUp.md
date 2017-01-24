@@ -29,6 +29,8 @@ Once that was done we had to actually decide what to do with ourselves so we bri
 
 A quick trick that was found straight away was that you can use the inspector in Apainter.
 
+![https://twitter.com/utopiah/status/818796182487109634](https://pbs.twimg.com/media/C1zynXlW8AUaqiR.jpg)
+
 1. start Apainter and use it
 1. remove the HMD, start the inspector with `ctrl+alt+i`
 1. modify (move, scale, delete, etc) your strokes or reference objects
