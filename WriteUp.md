@@ -1,8 +1,21 @@
-TL;DR: VR painting is really cool, it is not perfect but it works today!
+TL;DR: VR painting is really cool, it is _not_ perfect but it's fun and useful already today!
 
-Few days ago in Brussels the world first[*](#first) VR painting jam took place! The entire weekend of the 14 and 15 of January 2017 we gathered artists and hackers at MolenGeek and set up our virtual reality (VR) hardware. Saturday early morning in cold cold Brussels we started as early as 9AM, some fighting the snow from Antwerp and others like Vlad, our guest artist invited thanks to Mozilla, all the way from Germany. We installed several HTC Vive and an Oculus Rift. Making sure that we could easily (and safely!) move around without having interference from each other. 
+Few days ago in Brussels the world first[*](#first) VR painting jam took place! The entire weekend of the 14 and 15 of January 2017 we gathered artists and hackers at MolenGeek and set up our virtual reality (VR) hardware. Saturday early morning in cold cold Brussels we started as early as 9AM, some fighting the snow from Antwerp and others like Vlad, our guest artist invited thanks to Mozilla, all the way from Germany. We installed several HTC Vive and an Oculus Rift. Making sure that we could easily (and safely!) move around without having interference from each other.
 
-It's great to be able to install a bunch of fancy hardware in the same space until you figure out they don't always play so well. Here are few tips that helped us: 
+Before diving into some technical tips we need to clarify why we did that. Why did we all wake up so early and carried all our gear elsewhere? Because... **making 3D objects is hard!**
+
+It is becoming easier and easier to consume 3D objects in VR or on a traditional screen but before playing or working with those objects someone has to make them. Until recently that meant basically 
+
+1. drawing a curve and closing it
+1. pulling that flat object
+1. adjusting point in that extruded object
+1. rotating the object and repeating the last step until <strike>you give up</strike> you are satisfied.
+
+That was a pain but until few months ago it was the only affordable solution. Working in a 2D space, finding the point you want to change, rotate, change, repeat. It works but it is terribly tedious and not natural so it was limited to the few talented (it's not easy to project yourself in space) and dedicated (it takes hours) artists willing to accept the state of the tools. Then affordable precise room scale came along, meaning your position but also the position of your hands could be located in a 2x2x2m box with a sub-millimeter precision. There is no projection here, no mental model of axis, you push the button, move your arm, it draws in front of you. You take a step forward and can literally walk around your painting.
+
+Sadly this amazing progress in itself is not enough to make each and everyone of us artist. The same way that we can all take a pencil and draw on a piece of paper doesn't mean we will draw a master piece but at least, it means we can express ourselves naturally. **If we are willing to dedicate the time required to progress, we can all make 3D objects a lot more easily and that is great news for VR!** That's the promise of painting in VR.
+
+In order to train we had to install the precious hardware. It's great to be able to install a bunch of fancy hardware in the same space until you figure out they don't always play so well. Here are few tips that helped us: 
 * there is no problem having a Vive and Rift in the same room
 * you can install 2 Vive in the physical space sharing 2 base stations
 * install the base stations as high as you can
