@@ -56,7 +56,7 @@ To setup Apainter with the Oculus Touch
 1. enable webvr and gamepad extensions
 1. use [mchen's testing instance](https://a-painter.herokuapp.com/) (cf [mchen's branch](https://github.com/chenzlabs/a-painter/tree/heroku) and [PR 164](https://github.com/aframevr/a-painter/pull/164) )
 
-As the list of limitations and idea grew we had to dig inside (the code of Apainter](https://github.com/aframevr/a-painter) but thanks to [@feiss](https://twitter.com/feiss)'s (great article](https://blog.mozvr.com/creating-a-new-a-painter-brush-using-the-brush-api/) on `addPoint()` it was a lot easier.
+As the list of limitations and idea grew we had to dig inside [the code of Apainter](https://github.com/aframevr/a-painter) but thanks to [@feiss](https://twitter.com/feiss)'s [great article](https://blog.mozvr.com/creating-a-new-a-painter-brush-using-the-brush-api/) on `addPoint()` it was a lot easier.
 ![Code](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2261.JPG)
 
 The evening we gathered in the main space to paint one after the other, from VR artists like VR_Human or artists just discovering the tool Raphaël Villegas, to hackers to random curious visiting the space for the occasion. We played a bit of pictionary or draw inspired by music or each other.
@@ -73,26 +73,43 @@ Trying
 
 No excuses!
 
-As the night settled people left one by one until the most passionate programmed and painted until the sunrise.
+As the night settled people left one by one until the most passionate coded and painted until the sunrise.
 
 ![Raphael](https://vatelier.net/MyDemo/ApainterPhysics/previews/Raphael.jpg)
 
-Remote Q&A with feiss with which we clarified what was exciting and frustrating with Apainter right now.
+In the morning after a quick but well deserved breakfast (with some of the tastiest croissants and pains au chocolat from Brussels!) our favorite VR artist, VR_human, gave us an incredible session: drawing live in front of us while describing his thought process. He drew a nice pleasant beach while explaining
+
+- how you should not focus on details but rather draw and move on, again and again, accepting imperfections
+- which brush to use and when (e.g. 1st without light vs 2nd with)
+- how to reinforce depth with light and dark colors
+- how to play and use point of attentions
+- using helpers from a perspective that is not visible to the final user
+and a lot more. (Video coming soon).
+
+You can experience this beach [here in VR](https://aframe.io/a-painter/?url=https://ucarecdn.com/109e933f-458e-4469-b6b3-b0bbe85e07be/).
+
+After this amazing session we had the pleasure to have a remote Q&A with feiss. feiss in addition to writing the previously mentioned article, also painting some of the nicest work done with Apainter (cf [Apainter issue #99](https://github.com/aframevr/a-painter/issues/99)) including the beautiful VR fox. He was able to give us tips and explain what was the process that lead to Apainter. We clarified what was exciting and frustrating with Apainter right now then exchanged on how we could fix it.
 
 ![feiss](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2281.JPG)
 
-Last seconds ideas thanks to friends joining after lunch
+After lunch as more curious joined to try Apainter for the first time new ideas came from interactions for example exercising in VR and drawing Yoga poses.
 
 ![Yoga](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2288.JPG)
 
 ![yoga VR](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-148449055654.png)
 That you can try online right now [YogaVR](https://aframe.io/a-painter/?url=https://ucarecdn.com/59811718-62f6-4e21-ad66-3e3de6359868/)
 
-Goodies
-![Desktop](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2290.JPG)
+Despite the poor quality of the drawing (because of yours truly) this simple example shown a great use case of in VR painting: **prototyping spacial experience right now**. 
 
-![Laptop](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2291.JPG)
+We went from 
 
+* discussing about a topic (yoga) to 
+* a potential usage (checking proper yoga poses) to
+* testing if it is makes or not to
+* being able to share the result to anybody in the world
+in a matter of minutes!
+
+This shows another advantage of VR painting and WebVR. The faster we can iterate the faster we learn.
 
 Thanks to all participants for trusting is with your time, thanks to VR_Human for his skills and pedagogy, thanks to Mozilla for the financial support, thanks to MolenGeek for welcoming and hosting us!
 
