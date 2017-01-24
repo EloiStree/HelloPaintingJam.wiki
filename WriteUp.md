@@ -49,6 +49,7 @@ During lunch we discussed about everybody motivation for being there, discussed 
 ![TODO list](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484496529241.png)
 
 ![Apainter on the Oculus](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2260.JPG)
+
 To setup Apainter with the Oculus Touch 
 
 1. install the experimental chromium latest from webvr.info
@@ -61,22 +62,29 @@ As the list of limitations and idea grew we had to dig inside (the code of Apain
 The evening we gathered in the main space to paint one after the other, from VR artists like VR_Human or artists just discovering the tool Raphaël Villegas, to hackers to random curious visiting the space for the occasion. We played a bit of pictionary or draw inspired by music or each other.
 
 ![VladEvening](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2266.JPG)
+
 Watching the expert show us what can be done
 
 ![Evening1](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2269.JPG)
+
 Trying
 
 ![Evening2](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2271.JPG)
+
 No excuses!
 
 As the night settled people left one by one until the most passionate programmed and painted until the sunrise.
+
 ![Raphael](https://vatelier.net/MyDemo/ApainterPhysics/previews/Raphael.jpg)
 
 Remote Q&A with feiss with which we clarified what was exciting and frustrating with Apainter right now.
+
 ![feiss](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2281.JPG)
 
 Last seconds ideas thanks to friends joining after lunch
+
 ![Yoga](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2288.JPG)
+
 ![yoga VR](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-148449055654.png)
 That you can try online right now [YogaVR](https://aframe.io/a-painter/?url=https://ucarecdn.com/59811718-62f6-4e21-ad66-3e3de6359868/)
 
