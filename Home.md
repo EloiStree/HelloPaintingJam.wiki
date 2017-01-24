@@ -11,13 +11,13 @@
 - [[WriteUp]]
 - [[Photos]]
 - [[Artwork]]
-- Needs
-- Hack attempts
-- Tips and tricks
-- 3D scans
-- Coverage
-- 360 photos / videos
-- Follow up after the event
+- [Needs](#Needs)
+- [Hack attempts](#Hack-attempts)
+- [Tips and tricks](#Tips-and-tricks)
+- [3D scans](#3D-scans)
+- [Coverage](#Coverage)
+- [360 photos / videos](#360-photos-videos)
+- [Follow up after the event](#Follow-up-after-the-event)
 
 ## Needs
 1. scaling (to reach high place, work on details, etc)
@@ -77,3 +77,12 @@ Done with a Phab2Pro in minutes, no manual edition.
  - [demo video](https://www.youtube.com/watch?v=tkgOLiITANg)
 - initial position and rotation for shared painting could be easily done in [painter.js](https://github.com/aframevr/a-painter/blob/master/src/systems/painter.js#L26)
 - persisting template items position and rotation [demo video](https://www.youtube.com/watch?v=LQ3ca31fJ_k)
+
+## References
+- https://medium.com/@msfeldstein/make-a-vr-paintbrush-in-a-painter-68f802716cf9
+ - using a pre-made sketch for testing 
+- https://blog.mozvr.com/mastering-a-painter/
+ - using references, making line and stamp brushes 
+- https://labs.ideo.com/2016/03/07/how-we-did-it-prototyping-in-virtual-reality/
+- https://blog.mozvr.com/creating-a-new-a-painter-brush-using-the-brush-api/
+ - very detailed explanation of addPoint() 
