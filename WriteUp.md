@@ -6,6 +6,8 @@ Before diving into some technical tips we need to clarify why we did that. Why d
 
 It is becoming easier and easier to consume 3D objects in VR or on a traditional screen but before playing or working with those objects someone has to make them. Until recently that meant basically 
 
+![blender example](http://www.crystalspace3d.org/mediawiki/images/9/99/Tut_open_cylinder.png)
+
 1. drawing a curve and closing it
 1. pulling that flat object
 1. adjusting point in that extruded object
