@@ -2,8 +2,16 @@ Welcome to the PaintingJam_EditionJan2017 wiki!
 
 Visit our channel [#paintingjam](https://aframevr.slack.com/messages/paintingjam/) on the Aframe slack.
 
+# Table of content
 - [[Photos]]
 - [[Artwork]]
+- Needs
+- Hack attempts
+- Tips and tricks
+- 3D scans
+- Coverage
+- 360 photos / videos
+- Follow up after the event
 
 # Needs
 1. scaling (to reach high place, work on details, etc)
