@@ -2,6 +2,8 @@ TL;DR: VR painting is really cool, it is _not_ perfect but it's fun and useful a
 
 Few days ago in Brussels the world first[*](#first) VR painting jam took place! The entire weekend of the 14 and 15 of January 2017 we gathered artists and hackers at MolenGeek and set up our virtual reality (VR) hardware. Saturday early morning in cold cold Brussels we started as early as 9AM, some fighting the snow from Antwerp and others like Vlad, our guest artist invited thanks to Mozilla, all the way from Germany. We installed several HTC Vive and an Oculus Rift. Making sure that we could easily (and safely!) move around without having interference from each other.
 
+![Vladimir](https://vatelier.net/MyDemo/ApainterPhysics/previews/Vladimir.jpg)
+
 Before diving into some technical tips we need to clarify why we did that. Why did we all wake up so early and carried all our gear elsewhere? Because... **making 3D objects is hard!**
 
 It is becoming easier and easier to consume 3D objects in VR or on a traditional screen but before playing or working with those objects someone has to make them. Until recently that meant basically 
@@ -42,7 +44,9 @@ A quick trick that was found straight away was that you can use the inspector in
 
 This was a neat discovery even though it means removing then putting back the HMD and the controllers, which rapidly becomes cumbersome.
 
-During lunch we discussed about everybody motivation for being there, discussed what could realistically be done in less than 36hrs then started to paint and code during the afternoon. As time passed the list of ideas grew ....
+During lunch we discussed about everybody motivation for being there, discussed what could realistically be done in less than 36hrs then started to paint and code during the afternoon. As time passed the list of ideas grew until it became hard to recall what was a new idea, what was a recurring need, etc. So, what could be do? Use the tools at our disposal of course: you can then explore our [TODO list](https://aframe.io/a-painter/?url=https://ucarecdn.com/66f9e66d-4f1f-4f5c-b64e-3742894220a4/) as a VR painting with quick prototypes on the far boundaries of the space (don't forget that you can teleport).
+
+![TODO list](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484496529241.png)
 
 ![Apainter on the Oculus](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2260.JPG)
 To setup Apainter with the Oculus Touch 
@@ -51,15 +55,36 @@ To setup Apainter with the Oculus Touch
 1. enable webvr and gamepad extensions
 1. use [mchen's testing instance](https://a-painter.herokuapp.com/) (cf [mchen's branch](https://github.com/chenzlabs/a-painter/tree/heroku) and [PR 164](https://github.com/aframevr/a-painter/pull/164) )
 
+As the list of limitations and idea grew we had to dig inside (the code of Apainter](https://github.com/aframevr/a-painter) but thanks to [@feiss](https://twitter.com/feiss)'s (great article](https://blog.mozvr.com/creating-a-new-a-painter-brush-using-the-brush-api/) on `addPoint()` it was a lot easier.
+![Code](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2261.JPG)
+
 The evening we gathered in the main space to paint one after the other, from VR artists like VR_Human or artists just discovering the tool Raphaël Villegas, to hackers to random curious visiting the space for the occasion. We played a bit of pictionary or draw inspired by music or each other.
 
 ![VladEvening](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2266.JPG)
+Watching the expert show us what can be done
 
 ![Evening1](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2269.JPG)
+Trying
 
 ![Evening2](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2271.JPG)
+No excuses!
 
 As the night settled people left one by one until the most passionate programmed and painted until the sunrise.
+![Raphael](https://vatelier.net/MyDemo/ApainterPhysics/previews/Raphael.jpg)
+
+Remote Q&A with feiss with which we clarified what was exciting and frustrating with Apainter right now.
+![feiss](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2281.JPG)
+
+Last seconds ideas thanks to friends joining after lunch
+![Yoga](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2288.JPG)
+![yoga VR](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-148449055654.png)
+That you can try online right now [YogaVR](https://aframe.io/a-painter/?url=https://ucarecdn.com/59811718-62f6-4e21-ad66-3e3de6359868/)
+
+Goodies
+![Desktop](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2290.JPG)
+
+![Laptop](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2291.JPG)
+
 
 Thanks to all participants for trusting is with your time, thanks to VR_Human for his skills and pedagogy, thanks to Mozilla for the financial support, thanks to MolenGeek for welcoming and hosting us!
 
