@@ -115,7 +115,12 @@ Thanks to all participants for trusting is with your time, thanks to VR_Human fo
 
 Missed it and want to come to the next one? [Join our Meetup and be notified for the next one](https://www.meetup.com/VR-LAB-Brussels/)!
 
+***
+
+##Footnote
 <a name="first"></a>Well we think it's the first ever but if you organized one before please do let us know, we want to learn from your experience!
+
+***
 
 #But wait, there is more!
 Check our list of [tip&tricks](https://github.com/JamsCenter/PaintingJam_EditionJan2017/wiki#tips-and-tricks) or [code done after the event](https://github.com/JamsCenter/PaintingJam_EditionJan2017/wiki#follow-up-after-the-event).
