@@ -73,7 +73,7 @@ Trying
 
 No excuses!
 
-As the night settled people left one by one until the most passionate coded and painted until the sunrise.
+As the night settled people left one by one, only the most passionate coded and painted until the sunrise.
 
 ![Raphael](https://vatelier.net/MyDemo/ApainterPhysics/previews/Raphael.jpg)
 
