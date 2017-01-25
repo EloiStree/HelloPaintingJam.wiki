@@ -100,7 +100,7 @@ After lunch as more curious joined to try Apainter for the first time new ideas 
 
 ![Yoga](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2288.JPG)
 
-![yoga VR](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-148449055654.png)
+![yoga VR](https://vatelier.net/MyDemo/ApainterPhysics/previews/thumbs/screenshot-A-Painter-1484490556534.png)
 That you can try online right now [YogaVR](https://aframe.io/a-painter/?url=https://ucarecdn.com/59811718-62f6-4e21-ad66-3e3de6359868/)
 
 Despite the poor quality of the drawing (because of yours truly) this simple example shown a great use case of in VR painting: **prototyping spacial experience right now**. 
