@@ -115,6 +115,9 @@ We went from
 in a matter of minutes!
 
 This shows another advantage of VR painting and WebVR. The faster we can iterate the faster we learn.
+![](https://vatelier.net/MyDemo/ApainterPhysics/previews/trailer.jpg)
+
+[A short 5min video of some of our best moments](https://www.youtube.com/embed/n6uqpYgrE2E)
 
 Thanks to all participants for trusting is with your time, thanks to VR_Human for his skills and pedagogy, thanks to Mozilla for the financial support, thanks to MolenGeek for welcoming and hosting us!
 
