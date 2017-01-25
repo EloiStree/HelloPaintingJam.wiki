@@ -12,12 +12,13 @@ It is becoming easier and easier to consume 3D objects in VR or on a traditional
 
 ![blender example](http://www.crystalspace3d.org/mediawiki/images/9/99/Tut_open_cylinder.png)
 
-1. drawing a curve and closing it
-1. pulling that flat object
-1. adjusting point in that extruded object
-1. rotating the object and repeating the last step until <strike>you give up</strike> you are satisfied.
+1. Starting with a base primitive
+1. carefully picking vertices, polygons or edges
+1. adjust by pulling them around or applying complex 3d operations
+1. rotate the view to check the object from all sides
+1. go to step 1 or 2 until ~you give up~ you are satisfied
 
-That was a pain but that was the only affordable solution. Working in a 2D space, finding the point you want to change, rotate, change, repeat. It works but it is terribly tedious and not natural. It was limited to the few talented (it's not easy to project yourself in space) and dedicated (it takes hours) artists willing to accept the state of the tools. Then affordable precise room scale came along. Your position but also the position of your hands could be located in a 2x2x2m box with a sub-millimeter precision. There is no projection here, no mental model of axis: you push the button, move your arm, it draws in front of you. You take a step forward and can literally walk around your painting.
+That was a pain but that was the only affordable solution. Working in a 2D space, finding the point you want to change, rotate the view, change, repeat. It works but it is terribly tedious and not natural. It was limited to the few talented (it's not easy to project yourself in space) and dedicated (it takes hours) artists willing to accept the state of the tools. Then affordable precise room scale came along. Your position but also the position of your hands could be located in a 2x2x2m box with a sub-millimeter precision. There is no projection here, no mental model of axis: you push the button, move your arm, it draws in front of you. You take a step forward and can literally walk around your painting.
 
 ![VladMorning1](https://vatelier.net/MyDemo/ApainterPhysics/paintingjam/IMG_2275.JPG)
 
