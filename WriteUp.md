@@ -119,8 +119,8 @@ This shows another advantage of VR painting and WebVR. The faster we can iterate
 Thanks to all participants for trusting is with your time, thanks to VR_Human for his skills and pedagogy, thanks to Mozilla for the financial support, thanks to MolenGeek for welcoming and hosting us!
 
 <p align="center">
-<img src="https://vatelier.net/MyDemo/ApainterPhysics/previews/logos/mozilla.jpg"/>
 <img src="https://vatelier.net/MyDemo/ApainterPhysics/previews/logos/molengeek.jpg"/>
+<img src="https://vatelier.net/MyDemo/ApainterPhysics/previews/logos/mozilla.jpg"/>
 <img src="https://vatelier.net/MyDemo/ApainterPhysics/previews/logos/vrlab.jpg"/>
 <img src="https://vatelier.net/MyDemo/ApainterPhysics/previews/logos/jamscenter.jpg"/>
 </p>
