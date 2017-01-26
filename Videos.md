@@ -1,6 +1,10 @@
-- [Trailer](https://youtu.be/tr1pCJqDPAE)
-- [Start of the Jam](https://youtu.be/YT465iIMdhI)
-- [Workshop on A-Painter by VR Human](https://youtu.be/Vd5eSO0lbjk)
-- [Vladimir Illic, drawing](https://youtu.be/wIUZxDcjv7E)
-- [Raphael Villegas, drawing](https://youtu.be/vpBRFjyqSRA)
-- [End of the jam](https://youtu.be/n6uqpYgrE2E)
+- [Trailer](https://youtu.be/tr1pCJqDPAE) 5min
+- [Start of the Jam](https://youtu.be/YT465iIMdhI) 20min
+ - explaining what the goal is, who we are, what we plan to do
+- [Workshop on A-Painter by VR Human](https://youtu.be/Vd5eSO0lbjk) 24min
+ - a live painting with explanation of the different steps, tips and tricks
+- [Vladimir Illic, drawing](https://youtu.be/wIUZxDcjv7E) 10min
+ - painting
+- [Raphael Villegas, drawing](https://youtu.be/vpBRFjyqSRA) 4min
+ - paintings
+- [End of the jam](https://youtu.be/n6uqpYgrE2E) 5min
