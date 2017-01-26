@@ -3,4 +3,4 @@
 - [Workshop on A-Painter by VR Human](https://youtu.be/Vd5eSO0lbjk)
 - [Vladimir Illic, drawing](https://youtu.be/wIUZxDcjv7E)
 - [Raphael Villegas, drawing](https://youtu.be/vpBRFjyqSRA)
-- [End of the jam](https://youtu.be/n6uqpYgrE2E
+- [End of the jam](https://youtu.be/n6uqpYgrE2E)
