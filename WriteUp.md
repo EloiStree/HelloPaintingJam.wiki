@@ -143,4 +143,4 @@ Missed it and want to come to the next one? [Join our Meetup and be notified for
 ***
 
 #But wait, there is more!
-Check our list of [tip&tricks](https://github.com/JamsCenter/PaintingJam_EditionJan2017/wiki#tips-and-tricks) or [code done after the event](https://github.com/JamsCenter/PaintingJam_EditionJan2017/wiki#follow-up-after-the-event).
+Check our list of [tip&tricks](https://github.com/JamsCenter/PaintingJam_EditionJan2017/wiki#tips-and-tricks), [code done after the event](https://github.com/JamsCenter/PaintingJam_EditionJan2017/wiki#follow-up-after-the-event) or even [all our videos](https://github.com/JamsCenter/PaintingJam_EditionJan2017/wiki/Videos).
