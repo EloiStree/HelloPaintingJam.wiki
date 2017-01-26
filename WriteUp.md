@@ -93,6 +93,8 @@ and a lot more.
 
 <a href="https://youtu.be/Vd5eSO0lbjk"><img src="https://vatelier.net/MyDemo/ApainterPhysics/previews/VladLiveDemo.jpg"/></a>
 
+**If you want to efficiently improve how you paint in VR do take the time to watch this session, this was just amazing!**
+
 You can experience this beach [here in VR](https://aframe.io/a-painter/?url=https://ucarecdn.com/109e933f-458e-4469-b6b3-b0bbe85e07be/).
 
 After this amazing session we had the pleasure to have a remote Q&A with feiss. feiss, in addition to writing the previously mentioned article, also painting some of the nicest work done with Apainter (cf [Apainter issue #99](https://github.com/aframevr/a-painter/issues/99)) including the beautiful VR fox. He was able to give us tips and explain what was the process that lead to Apainter. We clarified what was exciting and frustrating with Apainter right now then exchanged on how we could fix it.
