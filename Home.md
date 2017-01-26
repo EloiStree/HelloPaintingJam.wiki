@@ -10,6 +10,7 @@
 ## Table of content
 - [[WriteUp]]
 - [[Photos]]
+- [[Videos]]
 - [[Artwork]]
 - [Needs](#needs)
 - [Hack attempts](#hack-attempts)
