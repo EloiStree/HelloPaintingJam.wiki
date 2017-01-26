@@ -1,4 +1,4 @@
-TL;DR: VR painting is really cool, it is _not_ perfect but it's fun and useful already today!
+TL;DR: VR painting is _not_ perfect but it's fun and useful already today! (<a href="#VRHuman">Watch VR_Human live painting session still</a>)
 
 Few days ago in Brussels the world first[*](#first) VR painting jam took place! The entire weekend of the 14 and 15 of January 2017 we gathered artists and hackers at MolenGeek and set up our virtual reality (VR) hardware. Saturday early morning in cold cold Brussels we started as early as 9AM. Some fighting the snow from Antwerp and others like VR_Human, our guest artist invited thanks to Mozilla, all the way from Germany. We installed several HTC Vive and an Oculus Rift. Making sure that we could easily (and safely!) move around without having interference from each other.
 
@@ -82,7 +82,7 @@ As the night settled people left one by one, only the most passionate coded and 
 
 Raphael explored nearly non stop, learning very fast
 
-In the morning after a quick but well deserved breakfast (with some of the tastiest croissants and pains au chocolat from Brussels!) our favorite VR artist, VR_human, gave us an incredible session: drawing live in front of us while describing his thought process. He drew a nice pleasant beach while explaining.
+<a name="VRHuman"/>In the morning after a quick but well deserved breakfast (with some of the tastiest croissants and pains au chocolat from Brussels!) our favorite VR artist, VR_human, gave us an incredible session: drawing live in front of us while describing his thought process. He drew a nice pleasant beach while explaining.
 
 - how you should not focus on details but rather draw and move on, again and again, accepting imperfections
 - which brush to use and when (e.g. 1st without light vs 2nd with)
