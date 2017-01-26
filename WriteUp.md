@@ -82,14 +82,16 @@ As the night settled people left one by one, only the most passionate coded and 
 
 Raphael explored nearly non stop, learning very fast
 
-In the morning after a quick but well deserved breakfast (with some of the tastiest croissants and pains au chocolat from Brussels!) our favorite VR artist, VR_human, gave us an incredible session: drawing live in front of us while describing his thought process. He drew a nice pleasant beach while explaining
+In the morning after a quick but well deserved breakfast (with some of the tastiest croissants and pains au chocolat from Brussels!) our favorite VR artist, VR_human, gave us an incredible session: drawing live in front of us while describing his thought process. He drew a nice pleasant beach while explaining.
 
 - how you should not focus on details but rather draw and move on, again and again, accepting imperfections
 - which brush to use and when (e.g. 1st without light vs 2nd with)
 - how to reinforce depth with light and dark colors
 - how to play and use point of attentions
 - using helpers from a perspective that is not visible to the final user
-and a lot more. (Video coming soon).
+and a lot more.
+
+<a href="https://youtu.be/Vd5eSO0lbjk"><img src="https://vatelier.net/MyDemo/ApainterPhysics/previews/VladLiveDemo.jpg"/></a>
 
 You can experience this beach [here in VR](https://aframe.io/a-painter/?url=https://ucarecdn.com/109e933f-458e-4469-b6b3-b0bbe85e07be/).
 
@@ -115,9 +117,8 @@ We went from
 in a matter of minutes!
 
 This shows another advantage of VR painting and WebVR. The faster we can iterate the faster we learn.
-![](https://vatelier.net/MyDemo/ApainterPhysics/previews/trailer.jpg)
+<a href="https://www.youtube.com/watch?v=n6uqpYgrE2E"><img src="https://vatelier.net/MyDemo/ApainterPhysics/previews/trailer.jpg"/></a>
 
-[A short 5min video of some of our best moments](https://www.youtube.com/embed/n6uqpYgrE2E)
 
 Thanks to all participants for trusting is with your time, thanks to VR_Human for his skills and pedagogy, thanks to Mozilla for the financial support, thanks to MolenGeek for welcoming and hosting us!
 
