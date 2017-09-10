@@ -1,5 +1,4 @@
 # VR Painting Jam
- #VR #Painting #Jam
 ## Software
 - [Tilt Brush](#)
 - [Quill](#)
@@ -15,4 +14,7 @@
 ### Result
 - [Pinterest]()
 - [Youtube]()
+## Social
+### Twitter
+[#VR #Painting #Jam](https://twitter.com/search?q=vr%20painting%20jam&src=typd), [#PaintingJamVR](https://twitter.com/search?f=tweets&q=PaintingJamVR&src=typd)
 
