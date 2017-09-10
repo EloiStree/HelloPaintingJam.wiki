@@ -1,4 +1,4 @@
-#VR Painting Jam: Artists & Hackers
+# VR Painting Jam: Artists & Hackers
 
 - What is VR painting ?
  - A-Painter, Tilt Brush, Quill are software working with virtual reality devices. They allow to draw in 3D naturally, using the space around you rather than a flat computer screen.
