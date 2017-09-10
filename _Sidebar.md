@@ -20,10 +20,12 @@
 
 ## Contact
 ### Strée Eloi
-[Jams Center]() (jams.center@gmail.com)      
+[Jams.Center](http://jams.center/)       
+_jams.center@gmail.com_            
 [Patreon](http://patreon.com/2am), [Facebook](https://www.facebook.com/streeeloi), [Twitter](https://twitter.com/jamscenter)
 
 ### Fabien Benetou  
-[VR Lab Brussels](http://fabien.benetou.fr)(fabien@vrlab-brussels.info)     
+[VR Lab Brussels](http://fabien.benetou.fr)       
+_fabien@vrlab-brussels.info_        
 [Facebook](https://www.facebook.com/benetou.fabien), [Twitter](https://twitter.com/utopiah)    
 
