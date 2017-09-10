@@ -18,6 +18,8 @@
 - [Website](#)
 - [Performers](#)
 
+----------------------------------------
+
 ## Contact
 ### Strée Eloi
 [Jams.Center](http://jams.center/)       
