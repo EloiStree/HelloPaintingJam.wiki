@@ -17,7 +17,11 @@
 - [Website](#)
 - [Performers](#)
 
-## Social
-### Twitter
-[#VR #Painting #Jam](https://twitter.com/search?q=vr%20painting%20jam&src=typd), [#PaintingJamVR](https://twitter.com/search?f=tweets&q=PaintingJamVR&src=typd)
+## Contact
+### Strée Eloi
+[Jams Center]() (jams.center@gmail.com)      
+[Patreon](http://patreon.com/2am), [Facebook](https://www.facebook.com/streeeloi), [Twitter](https://twitter.com/jamscenter)
 
+### Fabien Benetou
+[VR Lab Brussels](http://fabien.benetou.fr)(fabien@vrlab-brussels.info) 
+[#VR #Painting #Jam](https://twitter.com/search?q=vr%20painting%20jam&src=typd), [#PaintingJamVR](https://twitter.com/search?f=tweets&q=PaintingJamVR&src=typd)
