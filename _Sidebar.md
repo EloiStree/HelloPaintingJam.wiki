@@ -10,9 +10,9 @@
 
 ## Episode
 - [E1: Molengeek](#)
-- [E1.5: DigitYser](#) 
-- [E2: Ludum Dare 40](#)
+- [E2: DigitYser](#) 
+- [E3: Ludum Dare 40](#)
 ### Result
-- Pinterest
-- Youtube
+- [Pinterest]()
+- [Youtube]()
 
