@@ -1,4 +1,5 @@
 # VR Painting Jam
+[![](https://img.youtube.com/vi/n6uqpYgrE2E/2.jpg)](https://youtu.be/n6uqpYgrE2E?list=PLTFXrECXb08YtdrO1Fiu1y0EwcPKrpKrc)     
  Result: [Video](https://www.youtube.com/playlist?list=PLTFXrECXb08YtdrO1Fiu1y0EwcPKrpKrc&disable_polymer=true), [Image](https://fr.pinterest.com/PaintingJam/)       
 [#VR #Painting #Jam](https://twitter.com/search?q=vr%20painting%20jam&src=typd)    
 ## Software
