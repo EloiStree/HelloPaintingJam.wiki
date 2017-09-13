@@ -14,11 +14,13 @@
 ## Episode
 - [E1: Molengeek](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230009)
 - [E2: DigitYser](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230010) 
-- [E3: Ludum Dare 40](#)
+- [E3: Ludum Dare 40](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230011)
 
 ## Expert
-- [Website](#)
-- [Performers](#)
+- [Performers](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230001)
+
+
+- _**[Search for more**_](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230012)
 
 ----------------------------------------
 
