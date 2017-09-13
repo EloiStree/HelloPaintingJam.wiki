@@ -16,11 +16,11 @@
 - [E2: DigitYser](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230010) 
 - [E3: Ludum Dare 40](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230011)
 
-## Expert
-- [Performers](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230001)
+## Index
+- [VR Painting Performers](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230001)   
+- [Participants](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230013)
 
-
-- _**[Search for more**_](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230012)
+_**[Search for more](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230012)**_
 
 ----------------------------------------
 
