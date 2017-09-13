@@ -12,8 +12,8 @@
 - <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230000">All</a>
 
 ## Episode
-- [E1: Molengeek](#)
-- [E2: DigitYser](https://github.com/JamsCenter/PaintingJam/wiki/WriteUp) 
+- [E1: Molengeek](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230009)
+- [E2: DigitYser](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230010) 
 - [E3: Ludum Dare 40](#)
 
 ## Expert
