@@ -3,12 +3,12 @@
  Result: [Video](https://www.youtube.com/playlist?list=PLTFXrECXb08YtdrO1Fiu1y0EwcPKrpKrc&disable_polymer=true), [Image](https://fr.pinterest.com/PaintingJam/)       
 [#VR #Painting #Jam](https://twitter.com/search?q=vr%20painting%20jam&src=typd)    
 ## Software
+- <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230005">Blocks</a>
+- <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230007">A-Painter</a>
 - <a target="_blank" href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230002">Tilt Brush</a>
 - <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230003">Quill</a>
 - <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230004">Medium</a>
-- <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230005">Blocks</a>
 - <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230006">Gravity Sketch</a>
-- <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230007">A-Painter</a>
 - <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230000">All</a>
 
 ## Episode
