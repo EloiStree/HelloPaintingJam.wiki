@@ -28,7 +28,7 @@ _**[Search for more](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230012)*
 ### Strée Eloi
 [Jams.Center](http://jams.center/)       
 _jams.center@gmail.com_            
-[Patreon](http://patreon.com/2am), [Facebook](https://www.facebook.com/streeeloi), [Twitter](https://twitter.com/jamscenter)
+[Patreon](http://patreon.com/jamscenter), [Facebook](https://www.facebook.com/streeeloi), [Twitter](https://twitter.com/jamscenter)
 
 ### Fabien Benetou  
 [VR Lab Brussels](http://fabien.benetou.fr)       
