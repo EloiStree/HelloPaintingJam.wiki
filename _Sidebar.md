@@ -18,20 +18,5 @@
 
 ## Index
 - [VR Painting Performers](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230001)   
-- [Participants](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230013)
-
-_**[Search for more](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230012)**_
-
-----------------------------------------
-
-## Contact
-### Strée Eloi
-[Jams.Center](http://jams.center/)       
-_jams.center@gmail.com_            
-[Patreon](http://patreon.com/jamscenter), [Facebook](https://www.facebook.com/streeeloi), [Twitter](https://twitter.com/jamscenter)
-
-### Fabien Benetou  
-[VR Lab Brussels](http://fabien.benetou.fr)       
-_fabien@vrlab-brussels.info_        
-[Facebook](https://www.facebook.com/benetou.fabien), [Twitter](https://twitter.com/utopiah)    
+  
 
