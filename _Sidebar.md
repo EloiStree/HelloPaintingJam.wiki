@@ -1,6 +1,6 @@
 # VR Painting Jam
 [![](https://img.youtube.com/vi/n6uqpYgrE2E/2.jpg)](https://youtu.be/n6uqpYgrE2E?list=PLTFXrECXb08YtdrO1Fiu1y0EwcPKrpKrc)     
- Result: [Video](https://www.youtube.com/playlist?list=PLTFXrECXb08YtdrO1Fiu1y0EwcPKrpKrc&disable_polymer=true), [Image](https://fr.pinterest.com/PaintingJam/)       
+ Result: [Video](https://www.youtube.com/playlist?list=PLTFXrECXb08YtdrO1Fiu1y0EwcPKrpKrc&disable_polymer=true)   
 [#VR #Painting #Jam](https://twitter.com/search?q=vr%20painting%20jam&src=typd)    
 ## Software
 - <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230005">Blocks</a>
