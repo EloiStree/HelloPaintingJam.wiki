@@ -15,7 +15,6 @@
 ## Episode
 - [E1: Molengeek](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230009)
 - [E2: DigitYser](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230010) 
-- [E3: Ludum Dare 40](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230011)
 
 ## Index
 - [VR Painting Performers](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230001)   
