@@ -15,8 +15,20 @@
 ## Episode
 - [E1: Molengeek](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230009)
 - [E2: DigitYser](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230010) 
+### Info
+- [[WriteUp]]
+- [[Photos]]
+- [[Videos]]
+- [[Artwork]]
+- [Needs](#needs)
+- [Hack attempts](#hack-attempts)
+- [Tips and tricks](#tips-and-tricks)
+- [3D scans](#3D-scans)
+- [Coverage](#coverage)
+- [360 photos / videos](#360-photos-videos)
+- [Follow up after the event](#follow-up-after-the-event)
 
-## Index
+## On the web
 - [VR Painting Performers](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230001)   
   
 
