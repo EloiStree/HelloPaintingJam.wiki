@@ -16,7 +16,6 @@
 - [Masterpiece VR](MasterpieceVR)
 - [Vox VR](VoxVR)   
 - [Anim VR](AnimVR)
-[All](JAM%230000)    
 Q = On Quest
 ## Episode
 - [E1: Molengeek](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230009)
