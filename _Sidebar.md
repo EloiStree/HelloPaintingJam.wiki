@@ -3,15 +3,20 @@
  Result: [Video](https://www.youtube.com/playlist?list=PLTFXrECXb08YtdrO1Fiu1y0EwcPKrpKrc&disable_polymer=true)   
 [#VR #Painting #Jam](https://twitter.com/search?q=vr%20painting%20jam&src=typd)    
 ## Software
-- <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230005">Blocks</a>
-- <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230007">A-Painter</a>
-- <a target="_blank" href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230002">Tilt Brush</a>
-- <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230003">Quill</a>
-- <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230004">Medium</a>
-- <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230006">Gravity Sketch</a>
-- <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230014">Kingspray</a>
-- <a target="_blank"  href="https://github.com/JamsCenter/PaintingJam/wiki/JAM%230000">All</a>
-
+- [Blocks](JAM%230005)
+- [Quill](JAM%230003)
+- [Medium](JAM%230004)
+- [Kingspray](JAM%2300014)
+- [Gravity Sketch](JAM%230006) Q
+- [Tilt Brush](JAM%230002) Q
+- [A-Painter](JAM%230007)
+- [Makebox](Makebox)
+- [In Block](InBlock)
+- [Kodon](Kodon)
+- [Masterpiece VR](MasterpieceVR)
+- [Vox VR](VoxVR)   
+[All](JAM%230000)    
+Q = On Quest
 ## Episode
 - [E1: Molengeek](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230009)
 - [E2: DigitYser](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230010) 
