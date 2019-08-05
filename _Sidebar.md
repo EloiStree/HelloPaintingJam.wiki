@@ -9,7 +9,7 @@
 - [Kingspray](JAM%2300014)
 - [Gravity Sketch](JAM%230006) Q
 - [Tilt Brush](JAM%230002) Q
-- [A-Painter](JAM%230007)
+- [A-Painter](JAM%230007) Q
 - [Makebox](Makebox)
 - [In Block](InBlock)
 - [Kodon](Kodon)
