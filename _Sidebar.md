@@ -20,11 +20,12 @@ Q = On Quest
 ## Episode
 - [E1: Molengeek](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230009)
 - [E2: DigitYser](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230010) 
-### Info
-- [[WriteUp]]
-- [[Photos]]
-- [[Videos]]
-- [[Artwork]]
+### Painting Jam
+- [Introduction](PaintingJamIntro)
+  - [[WriteUp]]
+  - [[Photos]]
+  - [[Videos]]
+  - [[Artwork]]
 
 ## On the web
 - [VR Painting Performers](https://github.com/JamsCenter/PaintingJam/wiki/JAM%230001)   
